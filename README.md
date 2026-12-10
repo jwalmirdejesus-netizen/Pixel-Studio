@@ -1,6 +1,6 @@
 # Pixel-Studio
 
-https://pixel-studio-play.netlify.app/
+https://artpixel.htmly.com.br/
 
 ![Pixel-Studio](Screenshot_20260909-115732.jpg)
 
