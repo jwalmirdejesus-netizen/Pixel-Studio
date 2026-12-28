@@ -84,9 +84,6 @@ Seu desenho é salvo automaticamente no próprio navegador. Para não perder um 
 - **Paleta em .aco**: agora importa e exporta nesse formato, além de .gpl, .pal e .aseprite
 - **Converter para a paleta**: botão novo que converte o desenho inteiro para as cores da paleta
 
-keyson<details>
-<summary>Ver capturas de tela</summary>
-
 ![Pixel Studio no celular](Screenshot_20260909-123108.jpg)
 ![Captura 1](Screenshot_20260909-123249.jpg)
 ![Captura 2](Screenshot_20260909-123255.jpg)
