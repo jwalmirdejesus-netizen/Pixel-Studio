@@ -12,9 +12,17 @@ Editor de pixel art gratuito que roda direto no navegador, no computador e no ce
 - 15 ferramentas: lápis, borracha, balde, varinha mágica, linha, retângulo, círculo, elipse, degradê com dithering, seleção, laço, mover, conta-gotas, texto e tile para level design
 - Pixel perfect, espelhamento horizontal e vertical, snap, grade ortogonal e isométrica e minimapa
 - Padrões de pincel, pincel criado a partir da seleção e suavização de traço
-- Forma mágica: desenhe uma linha, retângulo ou círculo à mão e ele ajusta para a forma limpa
-- Sombra automática conforme a direção da luz
-- Foto em pixel art: transforma uma foto usando as cores da paleta atual
+- Forma mágica: desenhe uma linha, retângulo, círculo ou triângulo à mão e ele ajusta para a forma limpa, com botão para voltar ao seu traço original
+
+### Assistente ✨
+Recursos automáticos para quem está começando ou quer ganhar tempo, todos no menu **✨ Assistente**:
+
+- **Montar personagem**: escolha corpo, tom de pele, cabelo, roupa e cores, ou toque em sortear. O personagem nasce em camadas separadas, prontas para editar
+- **Animação em um toque**: transforma seu personagem parado em animação de andar, pular ou piscar, criando os frames sozinho
+- **Desenhe passo a passo**: guias na tela para desenhar gato, casa, árvore, personagem, peixe, flor e carro em 4 passos. O guia não entra no desenho, é só para seguir o traço
+- **Crie seu próprio guia** a partir do seu desenho, salve em arquivo e envie para outra pessoa abrir no Pixel Studio dela
+- **Foto em pixel art**: transforma uma foto usando as cores da paleta atual, com prévia antes de aplicar e escolha do tamanho da tela
+- **Sombra automática**: sombreia conforme a direção da luz, numa camada separada chamada Sombra e com controle de força, sem estragar o desenho original
 
 ### Camadas e histórico
 - Camadas com opacidade, trava de alpha e modos de mistura
@@ -27,6 +35,7 @@ Editor de pixel art gratuito que roda direto no navegador, no computador e no ce
 - FPS geral ou duração individual por frame
 - Marcadores para trechos da animação, como corrida ou ataque
 - Reprodução normal e em ping-pong
+- E para quem não quer animar frame a frame, a Animação em um toque cria andar, pular e piscar automaticamente
 
 ### Paletas
 - 27 paletas prontas, incluindo Game Boy, PICO-8, Commodore 64 e Sweetie 16, com busca e filtro por quantidade de cores
@@ -75,14 +84,18 @@ Seu desenho é salvo automaticamente no próprio navegador. Para não perder um 
 
 Últimas atualizações do Pixel Studio:
 
-- **Menus novos**: a barra de cima virou menus Arquivo, Imagem, Ver e Exportar, e alguns botões só aparecem quando a ferramenta certa está selecionada
-- **27 paletas prontas**: incluindo Game Boy, PICO-8, Commodore 64 e Sweetie 16, com busca e filtro por quantidade de cores
-- **Suas paletas**: dá para criar, salvar, editar e apagar suas próprias paletas
-- **Foto em pixel art**: transforma uma foto usando as cores da paleta atual
-- **Sombra automática**: sombreia o desenho conforme a direção da luz
-- **Forma mágica ✨**: endireita linha, retângulo e círculo desenhados à mão
-- **Paleta em .aco**: agora importa e exporta nesse formato, além de .gpl, .pal e .aseprite
-- **Converter para a paleta**: botão novo que converte o desenho inteiro para as cores da paleta
+- **Menu ✨ Assistente novo**: juntou os recursos automáticos num lugar só
+- **Montar personagem**: monte um personagem escolhendo corpo, pele, cabelo, roupa e cores, ou sorteie um. Ele nasce em camadas separadas
+- **Animação em um toque**: andar, pular e piscar criados automaticamente a partir do seu desenho
+- **Desenhe passo a passo**: 7 guias para seguir o traço, gato, casa, árvore, personagem, peixe, flor e carro
+- **Guia seu**: crie um guia do seu próprio desenho, salve em arquivo e compartilhe
+- **Foto com prévia**: agora você vê o resultado e escolhe o tamanho da tela antes de aplicar
+- **Sombra em camada separada**: com controle de força, sem alterar o desenho original
+- **Forma mágica com triângulo**: e botão para voltar ao seu traço original
+- **Janelas próprias**: renomear, limpar e excluir agora usam janelas do próprio editor, que funcionam em qualquer visualizador
+
+<details>
+<summary>Ver capturas de tela</summary>
 
 ![Pixel Studio no celular](Screenshot_20260909-123108.jpg)
 ![Captura 1](Screenshot_20260909-123249.jpg)
@@ -107,5 +120,9 @@ Em desenvolvimento ativo e já utilizável no navegador. Ideias e relatos de err
 
 Feito por **Keyson Julião**
 
-# Meu Linkedin
-(https://www.linkedin.com/in/keyson-julião-78ba7b431)
+- GitHub: [@jwalmirdejesus-netizen](https://github.com/jwalmirdejesus-netizen)
+- LinkedIn: [Keyson Julião](https://www.linkedin.com/in/keyson-julião-78ba7b431)
+
+## Licença
+
+[MIT](LICENSE). Pode usar, estudar e modificar.
