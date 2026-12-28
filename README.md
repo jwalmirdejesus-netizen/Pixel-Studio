@@ -4,7 +4,7 @@ Editor de pixel art gratuito que roda direto no navegador, no computador e no ce
 
 **[▶ Usar online](https://artpixel.htmly.com.br/)**
 
-![Pixel Studio](Screenshot_20260909-115732.jpg)
+![Pixel Studio](Screenshot_20261228-174248.jpg)
 
 ## O que dá para fazer
 
