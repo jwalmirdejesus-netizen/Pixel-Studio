@@ -107,8 +107,4 @@ Em desenvolvimento ativo e já utilizável no navegador. Ideias e relatos de err
 
 Feito por **Keyson Julião**
 
-[Keys](https://www.linkedin.com/in/keyson-julião-78ba7b431)
-
-## Licença
-
-[MIT](LICENSE). Pode usar, estudar e modificar.
+(https://www.linkedin.com/in/keyson-julião-78ba7b431)
