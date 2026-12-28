@@ -9,20 +9,33 @@ https://artpixel.htmly.com.br/
 
  Um editor de pixel art que roda direto no navegador, leve, com galeria e filtros e com um sistema de camadas, histórico ilimitado, galeria...
 
-### Status
-O que já funciona:
-[x] Ferramentas: lápis, borracha...
-[x] Sistema de camadas
-[x] Histórico ilimitado
-...
-
-Roadmap: v1.1 → paletas | v1.2 → animação | v1.3 → release
-
-Como usar
-1. Abra o pixel-studio.html
-2. Escolha o tamanho do canvas
-3. Desenhe e salve na galeria
-
+# O que dá para fazer
+Desenhar
+15 ferramentas: lápis, borracha, balde, varinha mágica, linha, retângulo, círculo, elipse, degradê com dithering, seleção, laço, mover, conta-gotas, texto e tile para level design
+Pixel perfect, espelhamento horizontal e vertical, snap, grade ortogonal e isométrica e minimapa
+Padrões de pincel, pincel criado a partir da seleção e suavização de traço
+Forma mágica: desenhe uma linha, retângulo ou círculo à mão e ele ajusta para a forma limpa
+Sombra automática conforme a direção da luz
+Foto em pixel art: transforma uma foto usando as cores da paleta atual
+Camadas e histórico
+Camadas com opacidade, trava de alpha e modos de mistura
+Camada de referência para decalcar uma imagem
+Histórico com desfazer e refazer, com painel para voltar a qualquer passo
+Salvamento automático no navegador e galeria de projetos
+Animar
+Frames com onion skin do anterior, do próximo ou dos dois
+FPS geral ou duração individual por frame
+Marcadores para trechos da animação, como corrida ou ataque
+Reprodução normal e em ping-pong
+Paletas
+27 paletas prontas, incluindo Game Boy, PICO-8, Commodore 64 e Sweetie 16, com busca e filtro por quantidade de cores
+Criar, salvar, editar e apagar suas próprias paletas
+Importar e exportar em .gpl, .pal, .aseprite e .aco
+Gerar rampa de sombreamento e converter o desenho inteiro para a paleta
+Exportar
+PNG do frame atual
+Sequência de PNGs, GIF animado e spritesheet horizontal, vertical ou em grade
+Escala de 1x até 8x, fundo transparente e JSON de coordenadas para usar em engines de jogo
 # Screenshot 
 
 ![Pixel-Studio](Screenshot_20260909-123108.jpg)
