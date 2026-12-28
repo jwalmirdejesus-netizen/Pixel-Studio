@@ -12,11 +12,16 @@ https://artpixel.htmly.com.br/
 # O que dá para fazer
 Desenhar
 15 ferramentas: lápis, borracha, balde, varinha mágica, linha, retângulo, círculo, elipse, degradê com dithering, seleção, laço, mover, conta-gotas, texto e tile para level design
+
 Pixel perfect, espelhamento horizontal e vertical, snap, grade ortogonal e isométrica e minimapa
+
 Padrões de pincel, pincel criado a partir da seleção e suavização de traço
+
 Forma mágica: desenhe uma linha, retângulo ou círculo à mão e ele ajusta para a forma limpa
+
 Sombra automática conforme a direção da luz
 Foto em pixel art: transforma uma foto usando as cores da paleta atual
+
 Camadas e histórico
 Camadas com opacidade, trava de alpha e modos de mistura
 Camada de referência para decalcar uma imagem
