@@ -115,14 +115,3 @@ HTML, CSS e JavaScript puros, sem framework e sem etapa de build. O editor intei
 ## Status
 
 Em desenvolvimento ativo e já utilizável no navegador. Ideias e relatos de erro são bem-vindos nas [issues](https://github.com/jwalmirdejesus-netizen/Pixel-Studio/issues).
-
-## Autor
-
-Feito por **Keyson Julião**
-
-- GitHub: [@jwalmirdejesus-netizen](https://github.com/jwalmirdejesus-netizen)
-- LinkedIn: [Keyson Julião](https://www.linkedin.com/in/keyson-julião-78ba7b431)
-
-## Licença
-
-[MIT](LICENSE). Pode usar, estudar e modificar.
