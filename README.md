@@ -99,7 +99,7 @@ Seu desenho é salvo automaticamente no próprio navegador. Para não perder um 
 
 ![Pixel Studio no celular](Screenshot_20261228-180257.jpg)
 ![Captura 1](Screenshot_20261228-180248.jpg)
-![Captura 2](Screenshot_20260909-123255.jpg)
+![Captura 2](Screenshot_20261228-180439.jpg)
 ![Captura 3](Screenshot_20261228-180328.jpg)
 
 </details>
